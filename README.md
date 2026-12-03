@@ -1,107 +1,84 @@
 
-<div class="profile">
-  <div class="header">
-    <h1>𓆩 BAIBOL BILIMBEKOV 𓆪</h1>
-    <p class="role">FRONTEND DEVELOPER</p>
-  </div>
+<div align="center">
 
-  <div class="line"></div>
+# 𓆩 BAIBOL BILIMBEKOV 𓆪
 
-  <h2>ABOUT ME</h2>
-  <p>
-    Салам! Мен Байбол Билимбеков.
-    Frontend Developer жана технология
-    дүйнөсүнө кызыккан адаммын.
-    Мен үчүн код — бул чыгармачылык.
-  </p>
+### FRONTEND DEVELOPER
 
-  <h2>SKILLS</h2>
-  <div class="skills">
-    <span>HTML</span>
-    <span>CSS</span>
-    <span>JavaScript</span>
-    <span>React</span>
-    <span>TypeScript</span>
-  </div>
+*Building the web, one line of code at a time.*
 
-  <h2>MY GOALS</h2>
-  <p>
-    🚀 Өнүгүү жана жаңы технологияларды үйрөнүү.<br>
-    💻 Сапаттуу долбоорлорду түзүү.<br>
-    🎯 Чоң максаттарга жетүү.
-  </p>
+🇰🇬 Kyrgyzstan • Bishkek
 
-  <div class="footer">
-    THINK • CODE • CREATE
-    <br>© 2026 BB.DEV
-  </div>
 </div>
 
-<style>
-.profile {
-  background: #080808;
-  color: white;
-  padding: 25px;
-  border: 1px solid #333;
-  border-radius: 18px;
-  font-family: Arial, sans-serif;
-  box-shadow: 0 0 25px #111;
-}
+---
 
-.header {
-  text-align: center;
-}
+## 👨‍💻 ABOUT ME
 
-.header h1 {
-  font-size: 23px;
-  letter-spacing: 2px;
-}
+Салам! Мен Байбол Билимбеков.
+Мен Frontend Developer жана веб-технологияларга кызыккан программистмин.
 
-.role {
-  color: #888;
-  letter-spacing: 5px;
-  font-size: 11px;
-}
+Менин максатым — заманбап, кооз жана функционалдуу веб-сайттарды түзүү. Ар дайым жаңы технологияларды үйрөнүп, өзүмдү өнүктүрүүгө аракет кылам.
 
-.line {
-  height: 1px;
-  background: #444;
-  margin: 20px 0;
-}
+- 💻 Frontend Development
+- 🚀 Жаңы технологияларды үйрөнүү
+- 🎯 Чоң долбоорлорду ишке ашыруу
+- 🌍 IT дүйнөсүндө өнүгүү
 
-h2 {
-  color: #aaa;
-  font-size: 13px;
-  letter-spacing: 3px;
-  margin-top: 25px;
-}
+---
 
-p {
-  color: #ccc;
-  line-height: 1.8;
-  font-size: 14px;
-}
+## ⚡ TECH STACK
 
-.skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
+<div align="center">
 
-.skills span {
-  border: 1px solid #555;
-  padding: 8px 12px;
-  border-radius: 8px;
-  color: white;
-  font-size: 12px;
-}
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-.footer {
-  text-align: center;
-  color: #777;
-  font-size: 11px;
-  letter-spacing: 3px;
-  margin-top: 30px;
-}
-</style>
+</div>
+
+---
+
+## 📊 GITHUB STATS
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=baibol15wrestling-ship-it&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=baibol15wrestling-ship-it&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 🎯 MY GOALS
+
+- [x] HTML & CSS үйрөнүү
+- [x] JavaScript менен иштөө
+- [ ] React'ти терең үйрөнүү
+- [ ] TypeScript өздөштүрүү
+- [ ] Full Stack Developer болуу
+- [ ] Чоң IT долбоорлорду түзүү
+
+---
+
+## 🧠 MY PHILOSOPHY
+
+> "Күчтүү программист болуу үчүн күн сайын үйрөнүү керек."
+
+<div align="center">
+
+### THINK • CODE • CREATE
+
+**BAIBOL BILIMBEKOV**
+
+*Never stop learning.*
+
+🇰🇬 Made with passion in Kyrgyzstan
+
+</div>
+
 
