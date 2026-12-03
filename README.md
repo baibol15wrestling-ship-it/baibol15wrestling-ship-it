@@ -1,5 +1,6 @@
 
 <div class="profile">
+  
   <div class="header">
     <h1>𓆩 BAIBOL BILIMBEKOV 𓆪</h1>
     <p class="role">FRONTEND DEVELOPER</p>
