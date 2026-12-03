@@ -1,16 +1,41 @@
-## Hi there 👋
+𓆩 𝑩𝑨𝑰𝑩𝑶𝑳 𝑩𝑰𝑳𝑰𝑴𝑩𝑬𝑲𝑶𝑽 𓆪
 
-<!--
-**baibol15wrestling-ship-it/baibol15wrestling-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+━━━━━━━━━━━━━━━━━━
 
-Here are some ideas to get you started:
+👤 АТЫМ: Байбол Билимбеков
+💻 КЕСИБИМ: Frontend Developer
+⚡ БАГЫТЫМ: IT • Programming • Technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+━━━━━━━━━━━━━━━━━━
+
+Мен жөн гана код жазбайм —
+мен идеяларды санариптик дүйнөгө айландырам.
+
+Ар бир долбоор — жаңы тажрыйба.
+Ар бир ката — жаңы сабак.
+Ар бир күн — өнүгүү үчүн мүмкүнчүлүк.
+
+━━━━━━━━━━━━━━━━━━
+
+⌘ SKILLS
+▸ HTML
+▸ CSS / SCSS
+▸ JavaScript
+▸ React
+▸ TypeScript
+▸ UI / UX
+▸ Responsive Web Design
+
+━━━━━━━━━━━━━━━━━━
+
+🎯 МАКСАТЫМ:
+Өз тармагымда мыкты адис болуу.
+Сапаттуу долбоорлорду жаратуу.
+Кыргыз IT коомчулугунун өнүгүшүнө салым кошуу.
+
+「 Аз сүйлө. Көп үйрөн. Натыйжа көрсөт. 」
+
+━━━━━━━━━━━━━━━━━━
+
+© 2026 — BAIBOL BILIMBEKOV
+DEVELOPER • CREATOR • DREAMER
